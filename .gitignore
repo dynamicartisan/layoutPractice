@@ -1,0 +1,39 @@
+# Laravel & PHP
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+/storage/app/public
+/storage/framework/*
+/storage/logs/*
+/bootstrap/cache/*
+.env
+.env.backup
+.phpunit.result.cache
+
+# Composer & NPM logs
+composer.lock
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# IDE & Editor files
+.idea
+.vscode
+*.sublime-project
+*.sublime-workspace
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Laravel specific (cache files)
+/.env.local
+.env.development
+.env.production
+/.php-cs-fixer.cache
+
+# Build files
+/public/hot
+/public/js/*.map
+/public/css/*.map
